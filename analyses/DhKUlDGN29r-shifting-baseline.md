@@ -178,6 +178,37 @@ Rules: cold colors dominate (roughly 80–90% of frame); warm amber is rationed 
 
 Negative prompt: photorealistic, 3D render, detailed faces, expressive cartoon acting, bright daylight, busy background, painterly texture, gradients, watermark, text.
 
+## Local production pipeline
+
+This art style is one of the cheapest to produce locally: flat shapes, a limited palette, and mostly static scenes. Three routes, in order of practicality for a daily Arabic-story account:
+
+### Route 1 — CPU only, vector animation (most consistent)
+
+- Draw scenes as vector shapes (SVG, Blender Grease Pencil, or Python/Manim-style programmatic animation) and keyframe the visual meter: water level, character position, lights dimming.
+- Requirements: any modern 4-core CPU, 8–16GB RAM, no GPU. Rendering flat 1080×1920 frames is trivial.
+- Advantage: perfect character and palette consistency across every Reel — the exact thing AI image models struggle with.
+- Cost: scenes must be built as reusable templates (pond, street, rooms, steps); new story = new arrangement of known shapes.
+
+### Route 2 — GPU image generation for scene art (RX 9060 XT 16GB class)
+
+- Tool: ComfyUI. The RX 9060/XT is listed under AMD's ROCm PyTorch packages for Windows 11 (`device-gfx1200`) and ROCm on Linux.
+- Models: SDXL is comfortable around 8GB VRAM; FLUX.1 needs roughly 12GB quantized (GGUF) or 16GB at FP8. Plan on 32GB system RAM and 50–100GB SSD for model files.
+- Workflow: generate 8–10 scene stills per Reel with the art-style bible prompt template, fixed seed and a reference image (IP-Adapter) or small style LoRA for consistency, then animate in the editor with slow zooms/pans, meter changes, and light dimming.
+- Check each model's license before commercial/client use; some FLUX.1 dev weights are non-commercial.
+
+### Route 3 — CPU-only AI image generation (possible, not practical)
+
+- SDXL/FLUX can run on CPU with 32GB+ RAM, but each image takes minutes instead of seconds. Acceptable for a single cover image; too slow for 10 scenes per Reel.
+
+### Recommended hybrid pipeline
+
+1. **Script:** local Arabic LLM drafts the parable (45–60s, ~110–140 Arabic words); human edits the hook and final question.
+2. **Scenes:** generate stills on GPU (Route 2) or assemble vector templates (Route 1); keep one visual meter per story.
+3. **Animation:** editor keyframes only — meter shrink, slow push-in, warm lights fading. No AI video model needed.
+4. **Voice:** record or synthesize Arabic narration separately; never rely on generated audio inside an image/video model.
+5. **Subtitles:** add Arabic captions as a separate text layer, short phrases rather than single words; never bake text into generated images.
+6. **Export:** 1080×1920, cover frame = the full premise in one image (character + prop + meter), caption ends with a family-memory question and a follow reason.
+
 ## Audio and voice analysis
 
 ### Verified audio facts
