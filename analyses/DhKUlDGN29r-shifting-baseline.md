@@ -5,7 +5,7 @@
 - **Checked:** 21 December 2026, Asia/Riyadh
 - **Duration:** 84 seconds
 - **Format:** vertical animated parable with English narration and word-by-word on-screen text
-- **Status:** story, caption, metrics, stored transcript, and cover frame analyzed. Direct playback verification of the full edit, music, sound effects, and vocal timbre is pending Instagram sign-in in the browser; those items are explicitly marked below rather than guessed.
+- **Status:** story, caption, metrics, stored transcript, cover frame, and sampled direct playback across the full piece analyzed. Playback only started after the account holder took over the browser and toggled audio. The browser's listening returned no readable audio, so narrator voice, music, sound effects, and mixing remain explicitly unverified below rather than guessed.
 
 ## Snapshot at check time
 
@@ -18,6 +18,8 @@
 | Like rate | 5.20% of plays |
 | Comment rate | 0.050% of plays |
 | Plays per follower | about 295x |
+
+During playback inspection later the same check, Instagram showed about 337K likes, 3,227 comments, 28.3K reposts, and 139K shares, so engagement was still climbing quickly.
 
 The distribution is overwhelmingly discovery-driven: the Reel reached roughly 295 plays for every follower the account had at check time. The like rate is strong for a long, concept-led Reel, while the comment count is large in absolute terms but small as a share of plays. The caption is engineered to convert that passive agreement into comments by asking viewers to report an elder's answer, and into saves by framing the piece as something to keep.
 
@@ -61,7 +63,7 @@ At night, a man repeatedly takes a small amount of water from a pond. An old fis
 - The man has no motive, cost, or consequence. That simplicity helps the parable, but it leaves the political/economic mapping open enough for viewers to project incompatible villains onto him.
 - The grandfather/father/viewer sequence assumes a broadly shared decline in neighborliness. It is emotionally legible, but not universal across cultures, housing types, or rural/urban settings.
 - At 84 seconds, it is long for a Reel. The repetition is thematically necessary, yet the middle depends on narration and visual change to prevent the yearly cycle from feeling static.
-- The final restoration imagery, as described by stored media understanding, risks implying that remembering the baseline is itself the solution. Memory is the first step, but the Reel does not show collective action to refill the pond.
+- The ending does not restore the pond: sampled playback ends with the bucket man still walking through the neighborhood carrying a glowing bucket, implying the taking continues. That is bleaker and more honest than a restoration image, but it also means the only offered response is memory and conversation, not collective action to refill the pond.
 
 ## Video and visual analysis
 
@@ -78,29 +80,39 @@ The cover uses a clean, flat 2D illustration with a strong cross-section composi
 
 This is an excellent thumbnail/cover composition because the entire premise is visible without text: man, bucket, pond, fish, night. The cross-section also prepares the viewer to track the water level as the story's main visual meter.
 
-### Visual language inferred from stored media understanding
+### Visual language verified in sampled playback
 
-- The animation is a minimalist animated parable rather than realistic motion.
-- The pond level functions as a progress bar for loss.
-- The tree roots act as the original baseline marker.
-- Generational change is shown through the fish and shrinking habitat rather than exposition.
-- The modern-life section contrasts the pond with neighbors, walls, and phone-focused isolation.
-- The ending returns to an elder and child by a full pond, visually restoring the baseline that the narration asks viewers to recover through memory.
+- Flat, minimalist 2D vector-style animation: thin white outlines, simple elongated figures, rounded fish, and largely static illustrated scenes with subtle character/water movement rather than fluid full animation.
+- Environments move from cross-section pond/underwater views and a night bank with moon, stars, and reeds to descending generational steps, residential streets/houses, and a grid of isolated rooms.
+- Palette: deep navy, teal water, dark brown earth, and black, punctuated by warm amber/orange fish, windows, string lights, and the glowing bucket.
+- Lighting is stylized night lighting — moonlight, underwater light rays, warm window glow, soft vignetting — with no realistic shadows.
+- Camera movement in sampled frames is minimal: mostly locked-off wide shots, occasional closer fish framing, and scene-to-scene cuts/dissolves. Several scenes hold for multiple seconds, so the pace is slow and contemplative rather than rapid-cut.
+- Some later scenes sit in the upper part of the player with black space below, unlike the full-frame cover.
+
+### Sampled scene sequence (approximate timings)
+
+No seek bar/timecode was visible, so timings are estimated from sampled playback order:
+
+1. **~0–8s:** Night pond cross-section; bucket man at the bank, fish below.
+2. **~8–18s:** Underwater school of pale fish with light rays.
+3. **~18–28s:** Closer fish/group shots; the fish appear to laugh off/dismiss the change.
+4. **~28–36s:** Pond/tree/bank views showing the water and space shrinking.
+5. **~36–44s:** The man lowering/carrying the bucket again — the yearly repetition.
+6. **~44–52s:** An older/dead fish, lower water cross-section, then a small orange new fish in the reduced pond.
+7. **~52–60s:** Three generations on descending steps/platforms, with large in-scene “NORMAL” text (white at top, yellow at bottom).
+8. **~60–68s:** Warm street scene with string lights and gathered people — the grandfather generation.
+9. **~68–76s:** Quieter, darker houses with sparser figures — the father generation — transitioning to isolated people in separate boxes looking at phones.
+10. **~76–84s:** The bucket man walks past houses carrying a glowing amber bucket, ending on that walking frame with no visible on-screen CTA text. The taking, visually, continues.
 
 ### On-screen text
 
-Stored on-screen text indicates short, word-by-word captions synchronized to narration. That style supports muted viewing and retention because each word becomes a small reveal. The risk is that fragmented words are harder to read as complete sentences, especially for non-native English viewers; the narration and simple visuals carry the meaning.
+Direct playback confirms bold white sans-serif subtitles, usually one word at a time, centered in the lower-middle/center of the animated area. That style supports muted viewing and retention because each word becomes a small reveal. The risk is that fragmented words are harder to read as complete sentences, especially for non-native English viewers; the narration and simple visuals carry the meaning. The only large in-scene text sampled is “NORMAL” in the generational-steps scene.
 
-### Pending direct-playback verification
+### Still not verified visually
 
-The following still need frame-by-frame playback confirmation before they should be treated as facts:
-
-- Exact shot list and timestamps
-- Cut frequency and whether scenes loop or continuously animate
-- Camera pans/zooms versus static compositions
-- Character animation quality, lip movement, and gesture timing
-- Subtitle font, color, stroke, position, and safe-zone behavior
-- Whether the final full-pond scene is literal, imagined, or a memory image
+- Exact timecodes and every cut/camera move (playback was intermittent and no timecode was visible)
+- Full subtitle transcript from playback alone
+- Character animation details between sampled frames
 
 ## Audio and voice analysis
 
@@ -123,7 +135,7 @@ The writing is built for a calm, low, deliberate narrator:
 
 ### Pending direct-listening verification
 
-Direct playback is still needed to verify:
+Direct playback was achieved for frames, but the browser's listening repeatedly returned no readable audio/transcript even while frames advanced. Direct listening is still needed to verify:
 
 - Narrator gender presentation, approximate age, accent, pitch, and vocal texture
 - Whether the voice is human, AI-generated, or heavily processed
