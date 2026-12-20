@@ -114,6 +114,70 @@ Direct playback confirms bold white sans-serif subtitles, usually one word at a 
 - Full subtitle transcript from playback alone
 - Character animation details between sampled frames
 
+## Art-style bible
+
+A reproducible spec distilled from the verified frames above. Use it to match the *system*, not to copy this creator's characters, scenes, or script.
+
+### Core identity
+
+- Flat minimalist 2D vector parable animation; an illustrated diagram, not a cartoon.
+- One idea per scene; every frame readable in a single glance without text.
+- Stillness is the mood: contemplative, grave, nocturnal.
+
+### Palette
+
+| Role | Color family | Use |
+| --- | --- | --- |
+| Night/background | Deep navy to black | Sky, negative space, isolation |
+| Water/life system | Saturated teal | The measurable thing being lost |
+| Earth/structure | Dark brown | Banks, ground, houses, steps |
+| Warm accent | Amber/orange | Fish, windows, string lights, glowing bucket — life, community, value |
+| Line/text | White | Character outlines, subtitles |
+
+Rules: cold colors dominate (roughly 80–90% of frame); warm amber is rationed so it always means life or value. As the story darkens, remove warm accents rather than adding new colors.
+
+### Characters
+
+- Simple elongated human figures, thin white outlines, minimal or no facial features, symbolic props only (hat, bucket, phone).
+- Animals as rounded silhouettes with simple eyes; one accent-colored individual marks the new generation/witness.
+- No realistic anatomy, clothing detail, or expression acting; posture and position carry meaning.
+
+### Composition
+
+- Cross-section/cutaway views for systems (pond, rooms, steps) so change is measurable.
+- Generous negative space, usually in the upper half; moon/stars or a single light source anchor the night.
+- One visual meter per story (water level, shelf, shade, crowd density) that visibly shrinks across scenes.
+- Generational decline shown spatially: descending steps, dimming windows, then a grid of isolated boxes.
+- Vertical 9:16 framing; keep the meter and characters clear of the subtitle zone near the bottom center.
+
+### Lighting and texture
+
+- Stylized night lighting only: moonlight, underwater light rays, warm window glow, soft vignetting.
+- Flat color fills; no realistic shadows, gradients-as-realism, or painterly texture.
+
+### Motion and editing
+
+- Mostly static illustrated scenes with subtle loops (water, slight character movement); locked-off wide shots.
+- Slow holds of several seconds; cuts/dissolves between scenes; occasional closer framing for a reaction beat.
+- No rapid cutting, camera shake, or energetic transitions; pace follows the narration's gravity.
+
+### Typography
+
+- Bold white sans-serif subtitles, one word at a time in the original; centered lower-middle of the animated area.
+- Large in-scene text reserved for a single concept word (here, “NORMAL”), white plus one yellow/amber repetition.
+- For Arabic adaptation, prefer short phrase-by-phrase captions over single-word fragmentation for readability.
+
+### Do / don't
+
+- Do: repeat one composition with one element changed; let color loss tell the story; end on an unresolved image.
+- Don't: add subplots, detailed backgrounds, expressive close-ups, bright daylight palettes, or decorative motion that competes with the meter.
+
+### Image-generation prompt template
+
+> Flat minimalist 2D vector parable illustration, vertical 9:16, deep navy night sky with crescent moon and sparse stars, teal cross-section [system: pond/rooms/steps], dark brown earth, thin white-outlined elongated faceless figure holding [symbolic prop], small warm amber accents only for [life/value element], generous negative space, stylized moonlight and soft vignette, flat color fills, no realistic shadows, no text, contemplative and grave mood
+
+Negative prompt: photorealistic, 3D render, detailed faces, expressive cartoon acting, bright daylight, busy background, painterly texture, gradients, watermark, text.
+
 ## Audio and voice analysis
 
 ### Verified audio facts
